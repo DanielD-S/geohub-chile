@@ -1,18 +1,18 @@
 {
-  "generado": "2026-12-29T16:54:59.440Z",
+  "generado": "2026-12-30T16:44:35.495Z",
   "resultados": {
     "sernageomin-concesiones": {
       "estado": "down",
       "detalle": "Error ArcGIS: Invalid URL",
-      "latenciaMs": 69,
-      "historial": "vvvvrrrrrrrrrrrrrrrrrrrrrrrrrr"
+      "latenciaMs": 76,
+      "historial": "vvvrrrrrrrrrrrrrrrrrrrrrrrrrrr"
     },
     "sernageomin-relaves": {
       "estado": "ok",
       "detalle": "Entrega datos",
       "lastEdit": "2024-06-18",
       "registros": 765,
-      "latenciaMs": 104,
+      "latenciaMs": 107,
       "historial": "vvvvvvvvvvvvvvvvvvvvvvvvvvvvvv"
     },
     "sernageomin-instalaciones": {
@@ -20,7 +20,7 @@
       "detalle": "Entrega datos",
       "lastEdit": "2025-12-19",
       "registros": 28999,
-      "latenciaMs": 103,
+      "latenciaMs": 105,
       "historial": "vvvvvvvvvvvvvvvvvvvvvvvvvvvvvv"
     },
     "sernageomin-atlas": {
@@ -28,90 +28,91 @@
       "detalle": "Entrega datos",
       "lastEdit": "2025-12-09",
       "registros": 28228,
-      "latenciaMs": 101,
+      "latenciaMs": 110,
       "historial": "vvvvvvvvvvvvvvvvvvvvvvvvvvvvvv"
     },
     "dga-red-hidrometrica": {
       "estado": "ok",
       "detalle": "Entrega datos",
       "registros": 5084,
-      "latenciaMs": 891,
-      "historial": "vrvvvvvvvvvvvvvvvvvvvvrvvvvvvv"
+      "latenciaMs": 1611,
+      "historial": "rvvvvvvvvvvvvvvvvvvvvrvvvvvvvv"
     },
     "dga-restriccion": {
       "estado": "ok",
       "detalle": "Entrega datos",
       "registros": 740,
-      "latenciaMs": 851,
-      "historial": "vavvvvvvvvvvvvvvvvvvvvrvvvvvvv"
+      "latenciaMs": 432,
+      "historial": "avvvvvvvvvvvvvvvvvvvvrvvvvvvvv"
     },
     "dga-escasez": {
       "estado": "ok",
       "detalle": "Entrega datos",
       "registros": 627,
-      "latenciaMs": 474,
-      "historial": "vvvvvvvvvvvvvvvvvvvvvvrvvvvvvv"
+      "latenciaMs": 427,
+      "historial": "vvvvvvvvvvvvvvvvvvvvvrvvvvvvvv"
     },
     "mma-humedales-urbanos": {
       "estado": "down",
       "detalle": "HTTP 403",
       "latenciaMs": 115,
-      "historial": "vvvvvvvvvvvvvavvvrrrrrrrrrrrrr"
+      "historial": "vvvvvvvvvvvvavvvrrrrrrrrrrrrrr"
     },
     "sma-areas-proteccion": {
-      "estado": "down",
-      "detalle": "Sin respuesta: Timeout (15s)",
-      "latenciaMs": 15610,
-      "historial": "vvvvvvvvvvvvvvvvvvvvaavvvvvvvr"
+      "estado": "ok",
+      "detalle": "Entrega datos",
+      "registros": 1097,
+      "latenciaMs": 1096,
+      "historial": "vvvvvvvvvvvvvvvvvvvaavvvvvvvrv"
     },
     "subpesca-acuicultura": {
       "estado": "ok",
       "detalle": "Entrega datos",
       "registros": 4672,
-      "latenciaMs": 2383,
-      "historial": "vvvvvvvvvvrvvvvvvvvvvvvvvvvvvv"
+      "latenciaMs": 2452,
+      "historial": "vvvvvvvvvrvvvvvvvvvvvvvvvvvvvv"
     },
     "subpesca-amerb": {
       "estado": "ok",
       "detalle": "Entrega datos",
       "registros": 71,
-      "latenciaMs": 304,
-      "historial": "vvvvvvvvvvrvvvvvvvvvvvvvvvvvvv"
+      "latenciaMs": 314,
+      "historial": "vvvvvvvvvrvvvvvvvvvvvvvvvvvvvv"
     },
     "minagri-incendios": {
       "estado": "ok",
       "detalle": "Entrega datos",
       "capas": 5,
-      "latenciaMs": 778,
-      "historial": "rvvvvvvvvvvvvvvvvvvvvvvvvvvvvv"
+      "latenciaMs": 770,
+      "historial": "vvvvvvvvvvvvvvvvvvvvvvvvvvvvvv"
     },
     "minagri-suelos": {
       "estado": "ok",
       "detalle": "Entrega datos",
       "capas": 15,
       "latenciaMs": 216,
-      "historial": "rvvvvvvvvvvvvvvvvvvvvvvvvvvvvv"
+      "historial": "vvvvvvvvvvvvvvvvvvvvvvvvvvvvvv"
     },
     "minagri-fruticola": {
       "estado": "ok",
       "detalle": "Entrega datos",
       "capas": 70,
-      "latenciaMs": 455,
-      "historial": "rvvvvvvvvvvvvvvvvvvvvvvvvvvvvv"
+      "latenciaMs": 837,
+      "historial": "vvvvvvvvvvvvvvvvvvvvvvvvvvvvvv"
     },
     "minagri-propiedades": {
       "estado": "ok",
       "detalle": "Entrega datos",
       "capas": 15,
-      "latenciaMs": 199,
-      "historial": "rvrvvavrvvvvvvvvvvvvvvvvvvvvvv"
+      "latenciaMs": 206,
+      "historial": "vrvvavrvvvvvvvvvvvvvvvvvvvvvvv"
     },
     "minvu-prc-valparaiso": {
       "estado": "ok",
       "detalle": "Entrega datos",
       "lastEdit": "2024-12-27",
       "registros": 49,
-      "latenciaMs": 211,
+      "latenciaMs": 104,
       "historial": "vvvvvvvvvvvvvvvvvvvvvvvvvvvvvv"
     },
     "minvu-limites-urbanos": {
@@ -119,7 +120,7 @@
       "detalle": "Entrega datos",
       "lastEdit": "2022-07-14",
       "registros": 56,
-      "latenciaMs": 73,
+      "latenciaMs": 79,
       "historial": "vvvvvvvvvvvvvvvvvvvvvvvvvvvvvv"
     },
     "minvu-campamentos": {
@@ -127,25 +128,25 @@
       "detalle": "Entrega datos",
       "lastEdit": "2019-09-25",
       "registros": 802,
-      "latenciaMs": 296,
+      "latenciaMs": 81,
       "historial": "vvvvvvvvvvvvvvvvvvvvvvvvvvvvvv"
     },
     "dmc-ema-resumen": {
       "estado": "warn",
       "detalle": "JSON válido pero no es GeoJSON (sin features)",
-      "latenciaMs": 791,
-      "historial": "vvvvvvvvvvvvvvvvvvvvvvvvvaaaaa"
+      "latenciaMs": 814,
+      "historial": "vvvvvvvvvvvvvvvvvvvvvvvvaaaaaa"
     },
     "dmc-riesgo-incendio": {
       "estado": "warn",
       "detalle": "JSON válido pero no es GeoJSON (sin features)",
-      "latenciaMs": 629,
-      "historial": "vvvvvvvvvvvvvvvvvvvvvvvvvaaaaa"
+      "latenciaMs": 808,
+      "historial": "vvvvvvvvvvvvvvvvvvvvvvvvaaaaaa"
     },
     "open-meteo": {
       "estado": "ok",
       "detalle": "Entrega datos",
-      "latenciaMs": 71,
+      "latenciaMs": 112,
       "historial": "vvvvvvvvvvvvvvvvvvvvvvvvvvvvvv"
     }
   }
